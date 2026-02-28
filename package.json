@@ -1,0 +1,24 @@
+{
+    "name": "trustworthy",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "next": "^14.2.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "recharts": "^2.12.0",
+        "framer-motion": "^11.0.0",
+        "leaflet": "^1.9.4",
+        "react-leaflet": "^4.2.1"
+    },
+    "devDependencies": {
+        "eslint": "^8.0.0",
+        "eslint-config-next": "^14.2.0"
+    }
+}
